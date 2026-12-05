@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-synthetic-data"
+version = "0.1.0"
+description = "Turn a plain-English description into a typed schema with Grok, then generate constraint-checked synthetic data as CSV or JSONL."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Lowe Malone" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+grok-synth = "synthetic_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

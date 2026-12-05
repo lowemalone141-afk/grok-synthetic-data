@@ -1,0 +1,21 @@
+customer_id,email,city,plan,monthly_fee_usd,signup_date,auto_renew,referral_code
+240891,jose.williams262@example.com,"Atlanta, GA",standard,14.55,02/16/2026,False,
+129724,daniel.thomas623@example.com,"Atlanta, GA",basic,19.82,07/28/2024,False,
+126681,amanda.smith962@example.org,"Houston, TX",premium,18.6,03/30/2025,False,hlhvhyoj
+122533,ashley.brown191@example.net,"Phoenix, AZ",basic,12.31,10/22/2026,False,jjspq
+512461,jose.johnson492@example.com,"Denver, CO",basic,9.76,02/06/2026,True,yfqm
+488521,sarah.smith481@example.com,"Phoenix, AZ",standard,22.72,03/17/2026,False,
+337961,james.miller553@example.net,"Houston, TX",basic,12.49,12/24/2025,True,
+674615,maria.smith393@example.net,"Miami, FL",standard,15.29,02/24/2025,True,
+482453,jose.miller964@example.net,"Denver, CO",basic,12.7,12/09/2025,True,kotazhuf
+677509,jose.garcia882@example.com,"Miami, FL",standard,20.05,06/06/2025,True,caoa
+890778,david.davis276@example.com,"Boston, MA",basic,11.63,12/08/2024,True,viuwj
+576789,chris.nguyen486@example.com,"New York, NY",basic,12.48,01/20/2025,True,
+865620,brian.miller989@example.net,"Denver, CO",standard,7.32,02/06/2024,True,
+268010,kevin.thomas558@example.com,"Miami, FL",basic,15.37,03/03/2024,True,vunbxj
+231788,michael.johnson314@example.com,"Los Angeles, CA",basic,22.02,11/20/2024,True,
+108892,amanda.johnson605@example.com,"Boston, MA",basic,20.24,11/08/2026,True,
+203835,michael.thomas606@example.com,"Atlanta, GA",basic,17.65,08/29/2025,False,
+741863,daniel.martinez19@example.com,"Houston, TX",premium,19.97,10/03/2024,True,
+807217,patricia.taylor955@example.net,"Seattle, WA",premium,20.39,09/19/2026,False,xbce
+277937,jennifer.miller275@example.org,"Boston, MA",standard,11.07,11/24/2025,True,

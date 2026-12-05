@@ -1,0 +1,14 @@
+{
+  "name": "subscriptions",
+  "description": "Customers of a US video streaming service",
+  "fields": [
+    {"name": "customer_id", "type": "integer", "min": 100000, "max": 999999, "unique": true},
+    {"name": "email", "type": "email", "unique": true},
+    {"name": "city", "type": "string", "examples": ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Phoenix, AZ", "Seattle, WA", "Denver, CO", "Atlanta, GA", "Miami, FL", "Boston, MA"]},
+    {"name": "plan", "type": "category", "choices": ["basic", "standard", "premium"], "weights": [0.5, 0.35, 0.15]},
+    {"name": "monthly_fee_usd", "type": "float", "min": 6.99, "max": 22.99, "decimals": 2},
+    {"name": "signup_date", "type": "date", "min": "2024-01-01", "max": "2026-11-30"},
+    {"name": "auto_renew", "type": "boolean"},
+    {"name": "referral_code", "type": "string", "pattern": "[a-z]{4,8}", "min_length": 4, "max_length": 8, "nullable": true, "null_rate": 0.3}
+  ]
+}
